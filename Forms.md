@@ -1,0 +1,25 @@
+## Example
+```HTML+ERB
+<%= form_for user, html: ajax_form_hash(dom_target(user)) do |f| %>
+  ...
+<% end %>
+```
+## ajax_form_hash adds ajax options to a form
+The first argument is a css selector telling thin man where to place the response html.
+
+The remaining arguments are optional named parameters, described below
+
+## All the Options
+`insert_method` is a jquery placement method, e.g. 'append', 'before', etc. The default is 'html', replacing the contents of the target with the response html.
+
+`error_target` is a css selector telling thin man where to put the response if the http response code is not 200 OK.
+
+`empty_on_success` is a css selector telling thin man to empty the contents of the selected dom element upon a successful response from the server.
+
+
+## Full Example
+```HTML+ERB
+<%= form_for User.new, html: ajax_form_hash('#users_container', ) do |f| %>
+  ...
+<% end %>
+```
