@@ -1,1 +1,3 @@
-Welcome to the thin-man wiki!
+## Documentation
+* [[Links|Links]]
+* [[Forms|Forms]]
