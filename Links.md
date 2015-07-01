@@ -2,7 +2,7 @@
 ```HTML+ERB
 <%= ajax_link 'edit', edit_user_path(user), {}, dom_target(user) %>
 ```
-## `ajax_link` is similar to Rails `link_to` with extra parameters
+## ajax_link is similar to Rails link_to with extra parameters
 The first three arguments are the same as rails `link_to` helper: link text, link href, and an html options hash. 
 
 The fourth argument is a css selector telling thin man where to place the response html.
