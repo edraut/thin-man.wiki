@@ -3,7 +3,9 @@
 <%= ajax_link 'edit', edit_user_path(user), {}, dom_target(user) %>
 ```
 ## `ajax_link` is similar to Rails `link_to` with extra parameters
-the first three arguments are the same as rails `link_to` helper: link text, link href, and an html options hash. The fourth argument is a css selector telling thin man where to place the response html. The remaining arguments are optional named parameters, described below
+The first three arguments are the same as rails `link_to` helper: link text, link href, and an html options hash. 
+
+The fourth argument is a css selector telling thin man where to place the response html. The remaining arguments are optional named parameters, described below
 
 ## All the Options
 `insert_method` is a jquery placement method, e.g. 'append', 'before', etc. The default is 'html', replacing the contents of the target with the response html.
