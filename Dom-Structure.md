@@ -5,7 +5,10 @@ In order to keep an AJAX app orderly, you need some patterns that keep response 
 In general, when adding a new resource to a list, you'll want to append or prepend the new element to a list container for the type of resource. Also, you'll want a typical error response to be a new rendering of the form with errors that replaces the old form. Reset on success is useful if the interface is commonly used to add multiple resources at a time.
 
 ```HTML+erb
-<%= form_for User.new, html: ajax_form_hash('#user_list', error_target: '#new_user_form_container', insert_method: 'append', reset_on_success: true) do |f| %>
+<%= form_for User.new,
+      html: ajax_form_hash('#user_list',
+        error_target: '#new_user_form_container',
+        insert_method: 'append', reset_on_success: true) do |f| %>
 ...
 <% end %>
 ```
