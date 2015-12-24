@@ -16,6 +16,7 @@ The remaining arguments are optional named parameters, described below
 
 `empty_on_success` is a css selector telling thin man to empty the contents of the selected dom element upon a successful response from the server.
 
+`reset_on_success` - if present this option tells thin_man to reset the form after a successful response.
 
 ## Full Example
 ```HTML+ERB
