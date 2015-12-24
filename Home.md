@@ -14,6 +14,6 @@ gem 'thin_man'
 <%= ajax_link 'edit', edit_user_path(user), {}, dom_target(user) %>
 ```
 
-## Documentation
+## Full Documentation
 * [[Links|Links]]
 * [[Forms|Forms]]
