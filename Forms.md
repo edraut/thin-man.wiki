@@ -19,7 +19,11 @@ The remaining arguments are optional named parameters, described below
 
 ## Full Example
 ```HTML+ERB
-<%= form_for User.new, html: ajax_form_hash('#users_container', insert_method: 'append', error_target: '#new_user_form', empty_on_success: '#new_user_form') do |f| %>
+<%= form_for User.new,
+      html: ajax_form_hash('#users_container',
+        insert_method: 'append',
+        error_target: '#new_user_form',
+        empty_on_success: '#new_user_form') do |f| %>
   ...
 <% end %>
 ```
