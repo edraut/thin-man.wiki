@@ -1,0 +1,27 @@
+## Default Response
+
+```ruby
+render_ajax
+```
+
+The `render_ajax` controller method acts just like the normal Rails render method, but it defaults to rendering a partial with the same name as the action instead of a full page. You may supply any options you supply to Rails render method, like locals, status, etc.
+
+```ruby
+render_ajax locals: {user: @user}
+```
+
+```ruby
+render_ajax status: 409
+```
+
+You don't have to use render_ajax, it is merely a convenience. `render partial: 'my_partial'` works just the same.
+
+## Response Formats
+
+If you want to respond with a flash message in addition to a representation of the resource, you can respond with JSON.
+
+```ruby
+render json: {
+  html: render_to_string(partial: 'my_partial', locals: {user: @user}),
+  flash_message: "You successfully updated your user profile" }
+```
