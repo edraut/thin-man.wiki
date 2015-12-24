@@ -14,6 +14,8 @@ The remaining arguments are optional named parameters, described below
 
 `http_method` tells thin_man what kind of http request to make to the server, e.g. GET, POST, PATCH, etc. The default for links is GET
 
+`empty_on_success` tells thin_man to empty the dom element indicated by the given selector after a successful response.
+
 ## Full Example
 ```HTML+ERB
 <%= ajax_link 'add one', things_path, {}, '#things_container',
