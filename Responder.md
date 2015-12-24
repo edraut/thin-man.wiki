@@ -1,10 +1,14 @@
 ## Default Response
 
 ```ruby
-render_ajax
+def edit
+  render_ajax
+end
 ```
 
-The `render_ajax` controller method acts just like the normal Rails render method, but it defaults to rendering a partial with the same name as the action instead of a full page. You may supply any options you supply to Rails render method, like locals, status, etc.
+The `render_ajax` controller method acts just like the normal Rails render method, but it defaults to rendering a partial with the same name as the action instead of a full page. In the example above, the partial named edit will be rendered.
+
+You may supply any options you supply to Rails render method, like locals, status, etc.
 
 ```ruby
 render_ajax locals: {user: @user}
