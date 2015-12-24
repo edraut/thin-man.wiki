@@ -4,7 +4,7 @@ __Keep Requests and Responses Simple.__
 The basic principle of Thin Man apps is to have a single request and a single response for a single resource.
 
 __Handle Side Effects with Foreign Office.__
-If your request has side effects, you'll want to use [Foreign Office](https://github.com/edraut/foreign-office/wiki) to allow your server to broadcast state changes that have side effects on the page, like updating calculated or redundant values, loading or replacing page sections, etc.
+If your request has side effects, you'll want to use [Foreign Office](https://github.com/edraut/foreign-office/wiki) to allow your server to broadcast state changes that have side effects on the page, like updating calculated or redundant values, loading or replacing related page sections, etc.
 
 ## Install It
 
