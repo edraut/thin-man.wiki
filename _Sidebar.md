@@ -1,4 +1,5 @@
 #####[[Home|Home]]
+#####[[Configuration|Configuration]]
 #####[[Links|Links]]
 #####[[Forms|Forms]]
 #####[[Delete|Delete]]
