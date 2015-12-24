@@ -23,3 +23,4 @@ gem 'thin_man'
 ## Full Documentation
 * [[Links|Links]]
 * [[Forms|Forms]]
+* [[Delete|Delete]]
