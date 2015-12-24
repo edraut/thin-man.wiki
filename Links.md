@@ -19,7 +19,7 @@ The remaining arguments are optional named parameters, described below
 ## Full Example
 ```HTML+ERB
 <%= ajax_link 'add one', things_path, {}, '#things_container',
-  http_method: 'POST', insert_method: 'append' %>
+  http_method: 'POST', insert_method: 'append', empty_on_success: '#new_thing_form_container' %>
 ```
 This example will send an http POST request to the things_path. The response will be appended to the dom element with the id 'things_container'. The http_method and insert_method options are independent, this example just uses both for brevity.
 
