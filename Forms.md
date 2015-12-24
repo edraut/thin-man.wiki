@@ -10,7 +10,7 @@ The first argument is a css selector telling thin man where to place the respons
 The remaining arguments are optional named parameters, described below
 
 ## All the Options
-`insert_method` is a jquery placement method, e.g. 'append', 'before', etc. The default is 'html', replacing the contents of the target with the response html.
+`insert_method` is a jquery placement method, e.g. `append`, `before`, etc. The default is `html`, replacing the contents of the target with the response html. This option behaves the same as the insert_method option in ajax_link.
 
 `error_target` is a css selector telling thin man where to put the response if the http response code is not 200 OK.
 
@@ -19,7 +19,7 @@ The remaining arguments are optional named parameters, described below
 
 ## Full Example
 ```HTML+ERB
-<%= form_for User.new, html: ajax_form_hash('#users_container', ) do |f| %>
+<%= form_for User.new, html: ajax_form_hash('#users_container', insert_method: 'append', error_target: '#new_user_form', empty_on_success: '#new_user_form') do |f| %>
   ...
 <% end %>
 ```
