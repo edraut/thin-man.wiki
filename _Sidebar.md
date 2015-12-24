@@ -1,6 +1,7 @@
 #####[[Home|Home]]
 #####[[Configuration|Configuration]]
 #####[[Links|Links]]
+#####[[Instant Links|Instant Links]]
 #####[[Forms|Forms]]
 #####[[Delete|Delete]]
 #####[[Responses|Responses]]
