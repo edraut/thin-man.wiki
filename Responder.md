@@ -20,7 +20,7 @@ render_ajax status: 409
 
 You don't have to use render_ajax, it is merely a convenience. `render partial: 'my_partial'` works just the same.
 
-## Response Formats
+## Flash Messages
 
 If you want to respond with a flash message in addition to a representation of the resource, you can respond with JSON.
 
