@@ -23,10 +23,10 @@ The remaining arguments are optional named parameters, described below
 <%= form_for User.new,
       html: ajax_form_hash('#users_container',
         insert_method: 'append',
-        error_target: '#new_user_form',
-        empty_on_success: '#new_user_form') do |f| %>
+        error_target: '#new_user_form_container',
+        reset_on_success: true) do |f| %>
   ...
 <% end %>
 ```
 
-This form will append successful response html to the dom element with the id `users_container`. Upon a successful response, the dom element with the id `new_user_form` will be emptied. However, if the response is an error, the html result will be inserted into the dom element with the id `new_user_form`. 
+This form will append successful response html to the dom element with the id `users_container`. Upon a successful response, the will be reset. However, if the response is an error, the html result will be inserted into the dom element with the id `new_user_form_container`, presumably a new rendering of the form with errors displayed. 
