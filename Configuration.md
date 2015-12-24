@@ -1,6 +1,20 @@
 ## Default Progress Indicator
 
+```HTML+erb
+<div class="ajax-progress" style="display: none;" id="ajax_progress_container">
+  <%= image_tag 'ajax-loader.gif' %>
+</div>
+```
+
+In order for Thin Man to show a default progress indicator for AJAX requests awaiting a response, you must provide the template in your layout. In the example above, the project has defined an `ajax-progress` class and provides an image asset `ajax-loader.gif`. These are examples only, you must style the progress indicator and provide visual content that fits your project's look-and-feel.
+
 ## CSRF token
+
+```HTML+erb
+<meta name="csrf-token" content="<%= form_authenticity_token.to_s %>">
+```
+
+In order for Thin Man to send POST and PATCH requests with the correct CSRF token for Rails controllers, you must add the Rails `form_authenticity_token` to your layout in an element that has the name attribute `csrf-token` and the content set to the token value.
 
 ## Flash Messages
 
