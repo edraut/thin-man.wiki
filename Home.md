@@ -21,6 +21,8 @@ gem 'thin_man'
 ```
 
 ## Full Documentation
+* [[Configuration|Configuration]]
 * [[Links|Links]]
 * [[Forms|Forms]]
 * [[Delete|Delete]]
+* [[Responses|Responses]]
