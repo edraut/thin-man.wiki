@@ -27,3 +27,5 @@ The remaining arguments are optional named parameters, described below
   ...
 <% end %>
 ```
+
+This form will append successful response html to the dom element with the id `users_container`. Upon a successful response, the dom element with the id `new_user_form` will be emptied. However, if the response is an error, the html result will be inserted into the dom element with the id `new_user_form`. 
