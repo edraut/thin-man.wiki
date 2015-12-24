@@ -11,15 +11,7 @@ gem 'thin_man'
 ## Use it
 
 ```HTML+ERB
-<ul <%= tab_set('user_tab', type: :ajax, default_tab: params[:user_tab] || 'profile') %> class="my_tab_class">
-  <li <%= tab_trigger('profile') %> href="<%= profile_user_path(user) %>>Profile</li>
-  <li <%= tab_trigger('friends') %> href="<%= friends_user_path(user) %>>Friends</li>
-  <li <%= tab_trigger('posts') %> href="<%= posts_user_path(user) %>>Posts</li>
-</ul>
-
-<section class="my_content_class" <%= tab_content('profile') %>></section>
-<section class="my_content_class" <%= tab_content('friends') %>></section>
-<section class="my_content_class" <%= tab_content('posts') %>></section>
+<%= ajax_link 'edit', edit_user_path(user), {}, dom_target(user) %>
 ```
 
 ## Documentation
