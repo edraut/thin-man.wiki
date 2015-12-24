@@ -23,6 +23,7 @@ gem 'thin_man'
 ## Full Documentation
 * [[Configuration|Configuration]]
 * [[Links|Links]]
+* [[Insntant Links|Instant Links]]
 * [[Forms|Forms]]
 * [[Delete|Delete]]
 * [[Responses|Responses]]
