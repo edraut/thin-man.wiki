@@ -27,7 +27,9 @@ Thin man automatically sends `ajax_delete` links with the DELETE HTTP method.
 ## Full Example
 
 ```HTML+erb
-<%= ajax_delete '', user_group_path(user_group), {class: "my_custom_delete"}, dom_target(user_group), replace_response: true, no_confirm: true, custom_progress: true %>
+<%= ajax_delete '', user_group_path(user_group), {class: "my_custom_delete"},
+      dom_target(user_group), replace_response: true, no_confirm: true,
+      custom_progress: true %>
 ```
 
 This link will delete the user_group join, replacing the contents of the user_group container with the response (presumably a form offering to recreate the join). The link will have the css class you created called `my_custom_delete`. There will be no confirm dialog when clicking the delete link, and no progress indicator will appear.
