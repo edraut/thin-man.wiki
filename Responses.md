@@ -39,4 +39,4 @@ render json: {
   flash_persist: true }
 ```
 
-The ajax flash requires some configuration, see [[Configuration|Configuration#flash-messages]]
+The ajax flash requires some configuration, see [[Configuration|Configuration#flash-messages]].
