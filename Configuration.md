@@ -32,4 +32,4 @@ In order to get flash messages from Thin Man you need to add some html to your l
 __Custom Dismiss Control__
 In the example above, the app defines its own dismiss style and behavior using the `my-dismiss` class and the `data-dismiss` binder. These are examples only, you must define your own dismiss control that fits the look and feel of your project.
 
-`data-thin-man-flash-content` This element will contain the actual flash message content from the AJAX response. See [[Responder|Responder]] for details on how to create a flash response.
+`data-thin-man-flash-content` This element will contain the actual flash message content from the AJAX response. See [[Responses|Responses]] for details on how to create a flash response.
