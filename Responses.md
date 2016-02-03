@@ -38,3 +38,5 @@ render json: {
   flash_message: "You successfully updated your user profile",
   flash_persist: true }
 ```
+
+The ajax flash requires some configuration, see here
