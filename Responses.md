@@ -29,3 +29,12 @@ render json: {
   html: render_to_string(partial: 'my_partial', locals: {user: @user}),
   flash_message: "You successfully updated your user profile" }
 ```
+
+By default, the flash message will fade after a few seconds. If you want it to persist, add the `flash_persist` option:
+
+```ruby
+render json: {
+  html: render_to_string(partial: 'my_partial', locals: {user: @user}),
+  flash_message: "You successfully updated your user profile",
+  flash_persist: true }
+```
