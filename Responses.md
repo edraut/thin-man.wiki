@@ -19,7 +19,9 @@ You don't have to use render_ajax, it is merely a convenience. `render partial: 
 If the request failed because of something sent by the requester, respond with a status of 409. This tells the Thin Man client to use the error target instead of the success target for the response. The most common case would be responding with the same form but displaying errors on incorrect fields:
 
 ```ruby
-render partial 'new', locals: {user: @user}, status: 409
+if @user.errors.any?
+  render partial 'new', locals: {user: @user}, status: 409
+end
 ```
 
 ## Flash Messages
