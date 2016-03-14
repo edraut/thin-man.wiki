@@ -13,12 +13,14 @@ You may supply any options you supply to Rails render method, like locals, statu
 ```ruby
 render_ajax locals: {user: @user}
 ```
+You don't have to use render_ajax, it is merely a convenience. `render partial: 'my_partial'` works just the same.
+
+##Error Response
+If the request failed because of something sent by the requester, respond with a status of 409. This tells the Thin Man client to use the error target instead of the success target for the response. The most common case would be responding with the same form but displaying errors on incorrect fields:
 
 ```ruby
-render_ajax status: 409
+render partial 'new', locals: {user: @user}, status: 409
 ```
-
-You don't have to use render_ajax, it is merely a convenience. `render partial: 'my_partial'` works just the same.
 
 ## Flash Messages
 
