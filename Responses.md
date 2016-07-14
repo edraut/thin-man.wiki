@@ -44,3 +44,13 @@ render json: {
 ```
 
 The ajax flash requires some configuration, see [[Configuration|Configuration#flash-messages]].
+
+## Modal Response
+
+```ruby
+render json: {
+  html: render_to_string(partial: 'my_partial', locals: {user: @user}),
+  hooch_modal: true}
+```
+
+This example will render the response HTML in a [Hooch Modal](https://github.com/edraut/hooch/wiki/modals#ajax-modal). Naturally this example requires the installation and configuration of [Hooch](https://github.com/edraut/hooch/wiki)
