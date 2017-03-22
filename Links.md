@@ -16,6 +16,8 @@ The remaining arguments are optional named parameters, described below
 
 `empty_on_success` tells thin_man to empty the dom element indicated by the given selector after a successful response.
 
+`progress_target` tells thin_man where to display the progress indicator. Defaults to the response target.
+
 ## Full Example
 ```HTML+ERB
 <%= ajax_link 'add one', things_path, {}, '#things_container',
