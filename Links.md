@@ -18,6 +18,10 @@ The remaining arguments are optional named parameters, described below
 
 `progress_target` tells thin_man where to display the progress indicator. Defaults to the response target.
 
+`mask_target` tells thin_man where to display a mask blocking interaction while awaiting a response.
+
+`mask_message` tells thin_man what text to display over the mask while waiting.
+
 `scroll_to` tells thin_man to gracefully scroll to the top of the target after a successful response.
 
 ## Full Example
@@ -26,6 +30,8 @@ The remaining arguments are optional named parameters, described below
   http_method: 'POST', insert_method: 'append',
   empty_on_success: '#new_thing_form_container',
   progress_target: '#spinner_container',
+  mask_target: '#new_thing_form_container',
+  mask_message: "We're creating your thing..."
   scroll_to: true
  %>
 ```
