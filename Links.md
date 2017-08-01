@@ -16,6 +16,8 @@ The remaining arguments are optional named parameters, described below
 
 `empty_on_success` tells thin_man to empty the dom element indicated by the given selector after a successful response.
 
+`remove_on_success` tells thin_man to remove the dom element indicated by the given selector after a successful response.
+
 `progress_target` tells thin_man where to display the progress indicator. Defaults to the response target.
 
 `mask_target` tells thin_man where to display a mask blocking interaction while awaiting a response.
