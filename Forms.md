@@ -20,6 +20,10 @@ The remaining arguments are optional named parameters, described below
 
 `reset_on_success` - if present this option tells thin_man to reset the form after a successful response.
 
+`mask_target` tells thin_man where to display a mask blocking interaction while awaiting a response.
+
+`mask_message` tells thin_man what text to display over the mask while waiting.
+
 ## Full Example
 ```HTML+ERB
 <%= form_for User.new,
