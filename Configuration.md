@@ -33,3 +33,12 @@ __Custom Dismiss Control__
 In the example above, the app defines its own dismiss style and behavior using the `my-dismiss` class and the `data-dismiss` binder. These are examples only, you must define your own dismiss control that fits the look and feel of your project.
 
 `data-thin-man-flash-content` This element will contain the actual flash message content from the AJAX response. See [[Responses|Responses#flash-messages]] for details on how to create a flash response.
+
+## Masking Content While Awaiting a Response
+If you want to use the `mask_target` and `mask_message` options for links or forms, you'll need to provide thin_man with a template for the dom of said mask. Don't forget to style it, thin_man is for those who need to build their own look-and-feel!
+
+```HTML+erb
+<div class="ajax-mask-public" style="display: none;" id="thin_man_mask">
+  <div class="ajax-mask-message" data-thin-man-mask-message="true"></div>
+</div>
+```
