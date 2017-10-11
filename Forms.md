@@ -30,7 +30,9 @@ The remaining arguments are optional named parameters, described below
       html: ajax_form_hash('#users_container',
         insert_method: 'append',
         error_target: '#new_user_form_container',
-        reset_on_success: true) do |f| %>
+        reset_on_success: true,
+        mask_target: '#id_of_this_form',
+        mask_message: "We're creating your user...") do |f| %>
   ...
 <% end %>
 ```
