@@ -45,5 +45,6 @@ This example will send an http POST request to the things_path. While the reques
   ... some complex HTML here ...
 </div>
 ```
-## ajax_link_attrs - same params as ajax_link, but will generate plain strings for data-attributes on any element. Thin_man will then make that whole element a clickable ajax link.
+## ajax_link_attrs
+This takes the same params as ajax_link, but will generate plain strings for data-attributes on any element. Thin_man will then make that whole element a clickable ajax link.
 
