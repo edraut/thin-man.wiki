@@ -39,4 +39,11 @@ The remaining arguments are optional named parameters, described below
 ```
 This example will send an http POST request to the things_path. While the request is being sent, the progress indicator will be displayed in the element with the DOM id 'spinner_container'. A mask will be placed over the element with the id `new_thing_form_container` displaying the text "We're creating your thing...". The response will be appended to the dom element with the id `things_container` and scroll to the top of the target. Upon a successful response from the server, thin_man will empty the contents of the dom element with the id `new_thing_form_container`.
 
+## Example with a plain DOM element
+```HTML+ERB
+<div <%= ajax_link_attrs 'edit', edit_user_path(user), {}, dom_target(user) %>>
+  ... some complex HTML here ...
+</div>
+```
+## ajax_link_attrs - same params as ajax_link, but will generate plain strings for data-attributes on any element. Thin_man will then make that whole element a clickable ajax link.
 
