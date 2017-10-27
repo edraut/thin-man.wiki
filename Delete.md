@@ -18,7 +18,7 @@ Thin man automatically sends `ajax_delete` links with the DELETE HTTP method.
 
 ## All the Options
 
-`replace_response` a css selector telling Thin Man to place replace the contents of the target with the html response. If this is not set, the target will be removed.
+`replace_response` if this is set to true Thin Man will replace the contents of the target with the html response. If this is not set, the target will be removed.
 
 `no_confirm` if this is set, Thin Man will not raise a browser confirm dialog when the delete link is clicked.
 
