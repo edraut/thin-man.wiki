@@ -7,7 +7,9 @@
 ## ajax_form_hash adds ajax options to a form
 The first argument is a css selector telling thin man where to place the response html.
 
-The remaining arguments are optional named parameters, described below
+The remaining arguments are optional named parameters, described below.
+
+This method returns a hash of data-attributes for use in a rails helper.
 
 ## All the Options
 `insert_method` is a jquery placement method, e.g. `append`, `before`, etc. The default is `html`, replacing the contents of the target with the response html. This option behaves the same as the insert_method option in ajax_link. This only applies to successful responses (HTTP 200).
