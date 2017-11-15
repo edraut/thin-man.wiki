@@ -6,7 +6,7 @@
 </div>
 ```
 
-In order for Thin Man to show a default progress indicator for AJAX requests awaiting a response, you must provide the template in your layout. In the example above, the project has defined an `ajax-progress` class and provides an image asset `ajax-loader.gif`. These are examples only, you must style the progress indicator and provide visual content that fits your project's look-and-feel.
+In order for Thin Man to show a default progress indicator for AJAX requests awaiting a response, you must provide the template in your layout. It must have the DOM id 'ajax_progress_container'. In the example above, the parent project has defined an `ajax-progress` class and provides an image asset `ajax-loader.gif`. These are examples only, you must style the progress indicator and provide visual content asset that fits your project's look-and-feel.
 
 ## CSRF token
 
