@@ -14,7 +14,7 @@ In order for Thin Man to show a default progress indicator for AJAX requests awa
 <meta name="csrf-token" content="<%= form_authenticity_token.to_s %>">
 ```
 
-In order for Thin Man to send POST and PATCH requests with the correct CSRF token for Rails controllers, you must add the Rails `form_authenticity_token` to your layout in an element that has the name attribute `csrf-token` and the content set to the token value.
+In order for Thin Man to send POST and PATCH requests with the correct CSRF token for Rails controllers, you must add the Rails `form_authenticity_token` to your layout in an meta tag that has the name attribute `csrf-token` and the content set to the token value.
 
 ## Flash Messages
 
