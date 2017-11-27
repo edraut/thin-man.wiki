@@ -54,3 +54,11 @@ render json: {
 ```
 
 This example will render the response HTML in a [Hooch Modal](https://github.com/edraut/hooch/wiki/modals#ajax-modal). Naturally this example requires the installation and configuration of [Hooch](https://github.com/edraut/hooch/wiki)
+
+## Execute Javascript on Client after Response
+
+```ruby
+  render json: {class_triggers: {"hooch.ReloadPage" => my_new_url}}
+```
+
+This example will instantiate a `hooch.ReloadPage` object, passing in my_new_url as a parameter. You can ask thin man to instantiate any javascript class and pass in any parameter you like.
