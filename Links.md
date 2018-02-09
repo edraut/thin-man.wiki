@@ -35,8 +35,8 @@ The remaining arguments are optional named parameters, described below
   empty_on_success: '#new_thing_form_container',
   progress_target: '#spinner_container',
   mask_target: '#new_thing_form_container',
-  mask_message: "We're creating your thing..."
-  no_mouse_click: false
+  mask_message: "We're creating your thing...",
+  no_mouse_click: false,
   scroll_to: true
  %>
 ```
