@@ -26,6 +26,8 @@ The remaining arguments are optional named parameters, described below
 
 `scroll_to` tells thin_man to gracefully scroll to the top of the target after a successful response.
 
+`no_mouse_click` this is a boolean which would default to false. It renders the the link un-clickable in the browser. More often this is relevant with instant links so stop a user from accidentally clicking a ajax_link_now, which can have extremely unpredictable behavior. However it can have its uses in a normal ajax link case where, perhaps upon reloading a partial, the preference would be to disable clicking.
+
 ## Full Example
 ```HTML+ERB
 <%= ajax_link 'add one', things_path, {}, '#things_container',
@@ -34,6 +36,7 @@ The remaining arguments are optional named parameters, described below
   progress_target: '#spinner_container',
   mask_target: '#new_thing_form_container',
   mask_message: "We're creating your thing..."
+  no_mouse_click: false
   scroll_to: true
  %>
 ```
