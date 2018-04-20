@@ -44,10 +44,10 @@ This example will send an http POST request to the things_path. While the reques
 
 ## Example with a plain DOM element
 ```HTML+ERB
-<div <%= ajax_link_attrs dom_target(user) %>>
+<div href="http://my_url.com" <%= ajax_link_attrs dom_target(user) %>>
   ... some complex HTML here ...
 </div>
 ```
 ## ajax_link_attrs
-This takes the same params as ajax_link, but will generate plain strings for data-attributes on any element. Thin_man will then make that whole element a clickable ajax link.
+This takes the same params as ajax_link (except for the link_to params like link text and href), but will generate plain strings for data-attributes on any element. Thin_man will then make that whole element a clickable ajax link.
 
