@@ -44,7 +44,7 @@ This example will send an http POST request to the things_path. While the reques
 
 ## Example with a plain DOM element
 ```HTML+ERB
-<div <%= ajax_link_attrs 'edit', edit_user_path(user), {}, dom_target(user) %>>
+<div <%= ajax_link_attrs dom_target(user) %>>
   ... some complex HTML here ...
 </div>
 ```
